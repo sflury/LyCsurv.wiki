@@ -1,5 +1,6 @@
 <section id="module-LyCsurv">
 <span id="lycsurv-module"></span><h1>LyCsurv</h1>
+<p> Module containing methods for training statistical survival models using Lyman continuum observations to predict Lyman continuum escape fractions </p>
 
 <span id="aft"></span><h2>AFT</h2>
 <dl class="py function">
