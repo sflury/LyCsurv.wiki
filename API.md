@@ -1,10 +1,10 @@
 <section id="module-LyCsurv">
 <span id="lycsurv-module"></span><h1>LyCsurv</h1>
+
+<span id="aft"></span><h2>AFT</h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="LyCsurv.AFT">
 <span class="sig-prename descclassname"><span class="pre">LyCsurv.</span></span><span class="sig-name descname"><span class="pre">AFT</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'f_esc(LyC)'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">intercept</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">StatsVerbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</dt>
-
-<span id="aft"></span><h2>AFT</h2>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>AFT</p>
 </dd>
