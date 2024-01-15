@@ -27,10 +27,6 @@ Last row is the upper uncertainty.</p>
 </dl>
 </dd>
 </dl>
-<dl class="py function">
-<dt class="sig sig-object py" id="interp_ph.interp_ph">
-<span class="sig-prename descclassname"><span class="pre">interp_ph.</span></span><span class="sig-name descname"><span class="pre">interp_ph</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">part</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base</span></span></em><span class="sig-paren">)</dt>
-<dd></dd></dl>
 
 </section>
 
@@ -71,11 +67,6 @@ or above (+1) the median of the predicted distribution</p>
 </dl>
 </dd>
 </dl>
-<dl class="py function">
-<dt class="sig sig-object py" id="cox_ph.cox_ph">
-<span class="sig-prename descclassname"><span class="pre">cox_ph.</span></span><span class="sig-name descname"><span class="pre">cox_ph</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'f_esc(LyC)'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</dt>
-<dd></dd></dl>
-
 </section>
 
 <section id="module-aft">
@@ -118,9 +109,4 @@ upper uncertainties corresponding to 0.16 and 0.84 quantiles</p>
 </dl>
 </dd>
 </dl>
-<dl class="py function">
-<dt class="sig sig-object py" id="aft.aft">
-<span class="sig-prename descclassname"><span class="pre">aft.</span></span><span class="sig-name descname"><span class="pre">aft</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'f_esc(LyC)'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">intercept</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span></dt>
-<dd></dd></dl>
-
 </section>
