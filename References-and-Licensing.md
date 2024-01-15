@@ -10,7 +10,6 @@
        number = {},
         pages = {},
           doi = {} }
-}
 @ARTICLE{Jaskot2024b,
        author = {{Jaskot}, Anne E., et al.},
         title = "{}",
@@ -21,7 +20,6 @@
        number = {},
         pages = {},
           doi = {} }
-}
 ```
 
 ## BibTeX Citation for `lifelines`
@@ -33,7 +31,6 @@
         month = {jan},
           url = {https://github.com/CamDavidsonPilon/lifelines},
           doi = {10.5281/zenodo.10456828} }
-}
 ```
 
 ## BibTeX Citation for `scikit-survival`
@@ -48,7 +45,6 @@
   pages   = {1-6},
   url     = {http://jmlr.org/papers/v21/20-729.html}
   doi     = {10.5281/zenodo.10445674} }
-}
 ```
 
 ## Licensing
