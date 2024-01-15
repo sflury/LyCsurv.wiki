@@ -3,6 +3,8 @@
 <dl class="py function">
 <dt class="sig sig-object py" id="LyCsurv.AFT">
 <span class="sig-prename descclassname"><span class="pre">LyCsurv.</span></span><span class="sig-name descname"><span class="pre">AFT</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'f_esc(LyC)'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">intercept</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">StatsVerbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</dt>
+
+<span id="aft"></span><h2>AFT</h2>
 <dd><dl class="simple">
 <dt>Name:</dt><dd><p>AFT</p>
 </dd>
@@ -53,6 +55,7 @@ Only returned if <cite>StatsVerbose</cite> set to <cite>True</cite>.</p>
 </dl>
 </dd></dl>
 
+<span id="coxph"></span><h2>CoxPH</h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="LyCsurv.CoxPH">
 <span class="sig-prename descclassname"><span class="pre">LyCsurv.</span></span><span class="sig-name descname"><span class="pre">CoxPH</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">resp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'f_esc(LyC)'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">StatsVerbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</dt>
@@ -103,6 +106,7 @@ Only returned if <cite>StatsVerbose</cite> set to <cite>True</cite>.</p>
 </dl>
 </dd></dl>
 
+<span id="interpph"></span><h2>InterpPH</h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="LyCsurv.InterpPH">
 <span class="sig-prename descclassname"><span class="pre">LyCsurv.</span></span><span class="sig-name descname"><span class="pre">InterpPH</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dat</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">part</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base</span></span></em><span class="sig-paren">)</dt>
@@ -135,6 +139,7 @@ Last row is the upper uncertainty.</p>
 </dl>
 </dd></dl>
 
+<span id="modassess"></span><h2>ModAssess</h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="LyCsurv.ModAssess">
 <span class="sig-prename descclassname"><span class="pre">LyCsurv.</span></span><span class="sig-name descname"><span class="pre">ModAssess</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">trn</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mod</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cens</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">concord</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'harrell'</span></span></em><span class="sig-paren">)</dt>
