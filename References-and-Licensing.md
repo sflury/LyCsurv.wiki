@@ -1,8 +1,8 @@
-## BibTeX Citations for LyC Surv
+## BibTeX Citations for `LyCsurv`
 ``` bibtex
 @ARTICLE{Jaskot2024a,
        author = {{Jaskot}, Anne E., et al.},
-        title = "{}",
+        title = "{Multivariate Predictors of LyC Escape I: A Survival Analysis of the Low-redshift Lyman Continuum Survey}",
       journal = {\apj},
          year = 2024,
         month = jan,
@@ -12,7 +12,7 @@
           doi = {} }
 @ARTICLE{Jaskot2024b,
        author = {{Jaskot}, Anne E., et al.},
-        title = "{}",
+        title = "{Multivariate Predictors of LyC Escape II: Predicting LyC Escape Fractions for High-Redshift Galaxies}",
       journal = {\apj},
          year = 2024,
         month = jan,
