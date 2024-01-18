@@ -75,7 +75,7 @@ which prints to the terminal command line using the `pprint` method
 
 and displays this figure using the `plot` method
 
-!['example of a training model using UV slope and O32 ratio'](train_examp.png)
+!['example of a training model using UV slope and O32 ratio'](https://github.com/sflury/LyCsurv/blob/main/train_examp.png)
 
 
 ## The `params.lis` Input File
