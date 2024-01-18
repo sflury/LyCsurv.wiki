@@ -188,4 +188,48 @@ Default is ‘harrell’.</p>
 </dl>
 </dd></dl>
 
+
+<dt class="sig sig-object py" id="LyCsurv.Train">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">LyCsurv.</span></span><span class="sig-name descname"><span class="pre">Train</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">resp</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'f_esc(LyC)'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">method</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'CoxPH'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">intercept</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">verbose</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<dl class="simple">
+<dt>Name:</dt><dd><p>Train</p>
+</dd>
+<dt>Purpose:</dt><dd><p>Train a specified survival model on reference data and assess the results.</p>
+</dd>
+<dt>Keyword Arguments:</dt><dd><dl class="field-list simple">
+<dt class="field-odd">resp (<em>str</em>)<span class="colon">:</span></dt>
+<dd class="field-odd"><p>string indicating the desired response variable. Options are
+‘f_esc(LyC)’, ‘f_esc(LyA)’, ‘f(LyC)’, and ‘f(LyA)’. Default is
+‘f_esc(LyC)’.</p>
+</dd>
+<dt class="field-even">method (<em>str</em>)<span class="colon">:</span></dt>
+<dd class="field-even"><p>string indicating the method of survival analysis to be
+used in the training run: ‘CoxPH’ or ‘AFT’. Default is ‘CoxPH’.</p>
+</dd>
+</dl>
+</dd>
+<dt>Attributes:</dt><dd><dl class="field-list simple">
+<dt class="field-odd">train (<em>numpy.ndarray</em>)<span class="colon">:</span></dt>
+<dd class="field-odd"><p>88x2 array containing the observed and predicted
+response variable</p>
+</dd>
+<dt class="field-even">stats (<em>tuple</em>)<span class="colon">:</span></dt>
+<dd class="field-even"><p>(_optional_) 4x1 tuple of model assessments
+containing the R^2, adjusted R^2, RMS, and concordance index.
+Only returned if <cite>StatsVerbose</cite> set to <cite>True</cite>.</p>
+</dd>
+<dt class="field-odd">resp (<em>str</em>)<span class="colon">:</span></dt>
+<dd class="field-odd"><p>response variable (corresponds to <cite>resp</cite> input)</p>
+</dd>
+<dt class="field-even">meth (<em>str</em>)<span class="colon">:</span></dt>
+<dd class="field-even"><p>method used for training (corresponds to <cite>method</cite> input)</p>
+</dd>
+</dl>
+</dd>
+</dl>
+
+
+</dd></dl>
+
 </section>
